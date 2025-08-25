@@ -1,0 +1,485 @@
+@media screen and (max-width:992px) {
+
+    .navbar .container .link{
+        display: none;
+       
+    }
+      
+    
+    .navbar .container .link + span i{
+   
+        display: contents !important;
+        font-size: 30px;
+    }
+
+    .navbar .container .nav-links{
+        display: none !important;
+    }
+
+
+    .popular-dishes .container .box{
+      
+    flex: 0 0 calc((100% - 20px )/ 2) !important;
+    
+
+}
+
+    .testimonials .container .box,
+    .our-reviews .container .box{
+      
+    flex: 0 0 calc((100% - 20px )/ 2) !important;
+    
+}
+    
+   .our-history .container .image-holder{
+
+    flex-basis: 100% !important;
+    padding: 0 !important;
+
+   }
+      .our-history .container .content-holder{
+
+    flex-basis: 100% !important;
+    padding: 0 !important;
+   }
+
+   .header  h1{
+    font-size: 45px !important;
+    font-weight: 900;
+    width: 100% !important;
+        word-wrap: break-word;
+}
+
+ .images-foods .img-holder {
+    flex: 1 0 calc((100% - 8px) / 2) !important;
+    }
+
+    .navbar .container label{
+
+        order: 1 !important;
+     
+    }
+    .navbar .container label .open{
+        display: flex !important;
+    }
+   
+  .navbar .container .close{
+        display: none;
+     }
+     .navbar .container .nav-links{
+         flex-direction: column;
+         position: absolute;
+        background: rgba(255, 255, 255, 0.6); ;
+          backdrop-filter: blur(10px);
+         top: 100%;
+         width: 100%;
+         padding: 10px;
+         z-index: 1;
+         
+        }
+
+    .navbar .container  #menu-check:checked ~ .nav-links{
+         display: flex !important;
+         
+                 
+      }
+     
+   .navbar .container  #menu-check:checked ~ label .open{
+        display: none !important;
+      }
+    .navbar .container  #menu-check:checked ~  label .close{
+        display: inherit;
+      }
+      .navbar .container ul li > .mega-menu .links a{
+        display: flex;
+        flex-direction: column;
+      }
+            .navbar .container ul > li {
+                position: relative;
+            }
+      .navbar .container ul li:hover > .mega-menu{
+        display: block !important;
+        opacity:1;
+        z-index: 1;
+        
+        
+      }
+      
+       .navbar .container ul li > .mega-menu{
+        display: none !important;
+        position: relative !important;
+        width: fit-content !important;
+        margin:  0 auto;
+        
+       }
+       .navbar .container ul li .mega-menu .links li a,
+       .navbar .container ul li .mega-menu .links li  .top-link {
+            border:none  !important;
+           background: rgba(255, 255, 255, 0.6) !important;
+          backdrop-filter: blur(10px) !important;
+          
+        }
+
+        .header{
+                background-position: center;
+        }
+
+   
+     
+
+
+}
+
+@media screen and (max-width:772px){
+    .popular-dishes .container .box{
+      
+    flex: 0 0 100% !important ;
+    
+}
+.popular-dishes .container::scroll-button(left){
+        right: -40px !important;
+        padding: 15px 15px !important;
+    }
+    .popular-dishes .container::scroll-button(right){
+        left: -40px !important;
+        padding: 15px 15px !important;
+    }
+    .popular-dishes .container{
+        padding: 0 !important;
+    }
+     .popular-dishes .container .box{
+        padding: 0 !important;
+    }
+
+
+    .img-fixed span{
+        display: none;
+    }
+
+    .img-fixed{
+        padding: 5px !important;
+    }
+
+        .testimonials .container .box,
+        .our-reviews .container .box{
+      
+            flex: 0 0 100% !important ;
+    
+             }
+
+.testimonials  .container::scroll-button(left){
+        right: -40px !important;
+        padding: 15px 15px !important;
+    }
+    .testimonials  .container::scroll-button(right){
+        left: -40px !important;
+        padding: 15px 15px !important;
+                
+
+    }
+     .book-reservation .container .content .box{
+          grid-column: 1 / 4 !important;
+    }
+
+    .best-dish{
+        background-position: center !important;
+    }
+
+     .images-foods .img-holder {
+    flex: 1 0 100% !important;
+    }
+    .our-news .container.categories2 > form input[type="text"],
+    .our-news .container.categories2.our-post1 > form input[type="text"]{
+        flex: 1;
+    }
+
+    .our-contancts .container .box1{
+        flex:  0 0 100% !important;
+    }
+      .our-contancts .container .box2{
+        flex:  0 0 100% !important;
+    }
+   
+
+
+}
+
+
+@media screen and (max-width:512px){
+ 
+
+    .container.categories1.our-post1 .contact-form .content .contact-info{
+        flex: 0 0 100% !important; 
+    }
+
+    .container.categories1.our-post1 > .comment-boxs .content .comment-box{
+        flex-direction: column !important;
+    }
+
+    .container.categories1.our-post1 > .comment-boxs .content .comment-box .text h4{
+        flex-direction: column !important;
+    }
+
+    .our-news .container.categories1.our-post1 .box .content .socials{
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    .our-news .container.categories1.our-post1 .box .content .image-boxs{
+        flex-direction: column;
+    }
+
+     .our-news .container.categories1 .box{
+        width: 100% !important;
+
+     }
+    .book-title{
+        padding: 15px 0 !important;
+    }
+
+    .stats .container{
+
+        padding: 0 !important;
+        width: 100% !important;
+
+    }
+
+    .best-dish .container h2{
+        font-size: 40px !important;
+    }
+
+    .menu-table .container{
+        width: 100%;
+    }
+    .testimonials h2{
+        font-size: 30px !important;
+    }
+
+    .testimonials span,
+    .our-reviews span{
+    font-size: 18px !important;
+    }
+    .testimonials .container .box,
+    .our-reviews .container .box{
+        padding: 0 !important;
+    }
+   .testimonials .container,
+   .our-reviews .container{
+    
+    padding: 0;
+   }
+
+     .header .container{
+        padding: 0 !important;
+    }
+    .navbar .container{
+        padding: 0 !important;
+    }
+    .menu-table .container{
+        padding: 0 !important;
+    }
+    
+    .our-history .container .box{
+        border-right: 0 !important;
+        border-bottom: 1px solid #ececec;
+    }
+    .container.categories2 > form input[type="text"]{
+        flex: 1;
+    }
+    
+   
+
+}
+
+@media screen and (max-width:320px){
+
+
+    .our-news .container.categories1.our-post1 > .other-posts{
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 10px;
+    }
+    .our-news .container.categories1.our-post1 > .other-posts .content-posts.revers {
+        text-align: center;
+        border:none !important;
+        border-top: solid 1px #ececec !important;
+        padding: 5px;
+        text-align: center !important;
+
+    }
+
+    .our-news .container.categories1.our-post1 > .other-posts .content-posts{
+        margin-bottom: 10px !important;
+    }
+
+    .our-news .container.categories2,
+    .our-news .container.categories2.our-posts1{
+        padding: 0 !important;
+        
+    }
+    .our-news .container.categories2 .posts li {
+        flex-direction: column;
+    }
+
+      .our-contancts .container {
+        width: 100% !important;
+        padding: 0 !important;
+    }
+    .contacts .container h1{
+        font-size: 40px !important;
+        text-align: center;
+    }
+    .our-contancts h2{
+        font-size: 50px !important;
+    }
+}
+
+
+@media screen and (max-width:420px){
+  
+
+     .our-news .container.categories1.our-post1 .box .content h2{
+        line-height: 1 !important;
+     }
+
+    .our-news .container.categories1.our-post1 .box .content .image-boxs .image-box img{
+        width: 100% !important;
+    }
+    .our-news .container.categories1.our-post1 .box .content{
+        padding: 0 !important;
+        text-align: center;
+    }
+    .our-menu .container .box {
+ 
+        margin-bottom: 10px;
+    }
+
+    .menu-book .container{
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    .our-menu .container .box h3{
+        word-wrap: break-word;
+    }
+
+    .lates-news .container{
+       padding: 0 !important;
+      
+           grid-template-columns: 1fr !important; 
+    }
+  
+    
+   
+       .footer .box form input[type="text"]{
+           padding: 12px 0px 12px 5px !important;
+           text-align: left;
+
+       }
+       .footer .box{
+        width: 100% !important;
+        padding: 0 !important;
+       }
+
+       .footer .container{
+        padding: 0 !important;
+           grid-template-columns: 1fr !important;
+       }
+       .footer .container .box p{
+          
+        width: 100%;
+        flex-wrap: wrap;
+       } 
+ 
+       .our-menu .container{
+        display: block !important;
+       }
+
+       .footer .box form {
+        flex-direction: column;
+
+    }
+
+    .our-chef .container{
+        grid-template-columns: 1fr !important;
+    }
+
+    .our-reviews > h2{
+        
+        word-wrap: break-word;
+
+    }
+
+    .stats .container{
+        grid-template-columns: 1fr !important ;
+    }
+
+    .book-reservation .container{
+        text-align: center;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    .container.categories2 form {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    flex-direction: column !important;
+}
+   
+.header a {
+    margin: 0 auto;
+}
+
+.header{
+    text-align: center;
+}
+
+ .best-dish .container {
+    text-align: center;
+    width: 100% !important;
+    padding: 0 !important;
+ }
+
+      .best-dish .container a{
+        margin: 0 auto;
+      }
+      .testimonials  .container::scroll-button(left),
+      .popular-dishes .container::scroll-button(right){
+       display: none !important;
+    }
+    .testimonials  .container::scroll-button(right),
+     .popular-dishes .container::scroll-button(left){
+        display: none !important;
+                
+
+    }
+
+  
+}
+
+
+@media screen and (max-width:1190px){
+}
+
+
+@media screen and (max-width:1200px){
+    
+    .book-reservation .container .content{
+        grid-template-columns: auto !important;
+    }
+    .our-news{
+        padding: 100px 0 !important;
+    }
+    .our-news .container.categories1{
+        flex: 0 0 100% !important;
+    }
+    .our-news .container.categories2{
+        flex: 0 0 100% !important;
+    }
+}
+
+
+
+
